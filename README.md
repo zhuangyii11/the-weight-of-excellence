@@ -1,3 +1,5 @@
 # The Weight of Excellence
 
-Interactive site: https://weight-of-excellence-interactive.zestyclout8.chatgpt.site/
+Public interactive site: https://zhuangyii11.github.io/the-weight-of-excellence/
+
+Source: https://github.com/zhuangyii11/the-weight-of-excellence
